@@ -46,4 +46,4 @@ Column-specific missing-value policies, configurable date formats and larger-fil
 
 ## License
 
-No license has been selected. All rights are reserved until the author chooses one. Do not assume permission to reuse or redistribute.
+Licensed under the [MIT License](LICENSE).

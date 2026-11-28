@@ -39,4 +39,4 @@ Políticas de ausências por coluna, formatos de data configuráveis e processam
 
 ## Licença
 
-Nenhuma licença foi escolhida. Todos os direitos estão reservados até que o autor escolha uma licença; não presuma permissão para reutilizar ou redistribuir.
+Distribuído sob a [licença MIT](LICENSE).
